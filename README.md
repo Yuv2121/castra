@@ -112,10 +112,6 @@ def scrub_before_embedding(profile: dict, store: MappingStore) -> dict:
 
 <img width="1520" height="292" alt="image" src="https://github.com/user-attachments/assets/1ef4429b-0490-4f75-a600-44dc84c34e98" />
 
-### PII Handling
-
-<img width="1520" height="864" alt="image" src="https://github.com/user-attachments/assets/36504c76-a58a-4362-8899-fc24d56da724" />
-
 
 ---
 
@@ -161,6 +157,7 @@ A targeted review against the OWASP Top 10 for LLM Applications, focused on **LL
 
 Defense in depth comes from the approval gate, the PII layer, and request-level tracing.
 
+<img width="1520" height="864" alt="image" src="https://github.com/user-attachments/assets/36504c76-a58a-4362-8899-fc24d56da724" />
 ---
 
 ## Self-hosted serving benchmark
